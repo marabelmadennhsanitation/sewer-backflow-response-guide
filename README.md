@@ -73,6 +73,13 @@ A bilingual incident-response reference for residents, property managers and fac
 - [English wastewater backflow incident record](https://mustafahhvghmu-lmpoq.wordpress.com/en/wastewater-backflow-incident-record/)
 - [أدلة تقييم مصارف عجمان / Ajman apartment drainage checklist](https://mustafahhvghmu-lmpoq.wordpress.com/2026/12/27/ajman-apartment-drainage-checklist/)
 
+## منشورات توعوية من مأرب المدينة | Related social guidance
+
+منشوران منشوران بالفعل على الحساب الرسمي @maraibalmadina، يُكملان دليل التعامل مع الطفح. الصور توضيحية وليست توثيقاً لحالة ميدانية. / Both are published on the official Instagram account; the visuals are illustrative rather than field evidence.
+
+- **Instagram Reel — [رجوع مياه الصرف من أكثر من بالوعة؟ متى تحتاج إلى تسليك المجاري؟](https://www.instagram.com/reel/DhO_AvuqQKc/)** — يوضح أهمية تحديد المصرف الأول المتأثر وعدم افتراض أن السبب داخل الوحدة نفسها عندما تتأثر عدة مصارف أو شقق. / Explains how to report multiple affected fixtures and the possibility of a shared line in Sharjah, Dubai and Ras Al Khaimah.
+- **Instagram post — [طفح المجاري في الشارقة: متى تبلّغ البلدية ومتى تطلب معاينة؟](https://www.instagram.com/p/DhNwAYcvzz5/)** — يميّز بين الإبلاغ عن منهل في شارع عام وطريقة تنسيق المعاينة داخل العقار، مع تجنّب المياه الملوثة وعدم رفع الغطاء. / Distinguishes public-network reporting from private-property assessment and reinforces safety precautions.
+
 ## مراجع سلامة عامة | General safety references
 
 These public-health references support the general precautions above; follow UAE authorities for local reporting and emergency instructions.
