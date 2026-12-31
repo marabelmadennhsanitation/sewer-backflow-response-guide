@@ -95,3 +95,11 @@ These public-health references support the general precautions above; follow UAE
 - [طلب معاينة / Request an assessment](https://wa.me/971526480547)
 
 تُنسق الخدمات بعد تأكيد الموقع والتوفر والتصريح ونطاق المعاينة والاشتراطات المحلية. عند الخطر الفوري اطلب خدمات الطوارئ المختصة. / Visits are arranged subject to location, availability, authorisation, scope and local requirements; contact relevant emergency services for immediate danger. No guaranteed response time, diagnosis or result is implied.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [TikTok — رجوع مياه الغسالة من بالوعة الحمام](https://www.tiktok.com/@marab_elmadennh_ph/video/7722621158637489416)
+- [TikTok — رجوع الماء من بالوعة الحمام عند فتح حنفية المطبخ](https://www.tiktok.com/@marab_elmadennh_ph/video/7724805584666643733)
